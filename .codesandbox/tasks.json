@@ -1,0 +1,19 @@
+{
+  "$schema": "https://codesandbox.io",
+  "setupTasks": [
+    {
+      "name": "Install Dependencies",
+      "command": "npm install --legacy-peer-deps"
+    }
+  ],
+  "tasks": {
+    "develop": {
+      "name": "Gatsby Develop",
+      "command": "npx gatsby develop -H 0.0.0.0 -p 8000",
+      "runAtStart": true,
+      "preview": {
+        "port": 8000
+      }
+    }
+  }
+}
